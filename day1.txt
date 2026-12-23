@@ -1,6 +1,7 @@
 MTD COMPITATIVE PROGRAMMING
 sample  creation 
 introduction to github 
+lecture by mtd sir in vidya vardhaka college of engineering 
 DAY1 THURSDAY 06/03/2025
 
 IMPORTANT GIT COMMANDS  
