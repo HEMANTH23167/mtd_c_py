@@ -39,6 +39,9 @@ def get_menu(choice, stack):
     }
     menu.get(choice, invalid_choice)(stack)
 
+
+
+
 def start_app(stack):
     choice = 0
     while True:
